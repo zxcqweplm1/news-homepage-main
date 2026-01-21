@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+
+@theme {
+    --background-color-orange: hsl(35, 77%, 62%);
+    --background-color-red: hsl(5, 85%, 63%);
+    --color-red: hsl(5, 85%, 63%);
+    --background-color-offwhite: hsl(36, 100%, 99%);
+    --color-offwhite: hsl(36, 100%, 99%);
+    --background-color-grayblue: hsl(233, 8%, 79%);
+    --color-grayblue: hsl(233, 8%, 79%);
+    --background-color-darkgrayblue:  hsl(236, 13%, 42%);
+    --color-darkgrayblue:  hsl(236, 13%, 42%);
+    --background-color-darkblue: hsl(240, 100%, 5%);
+
+}
+
+
+body {
+    max-width: 375px;
+    margin: auto;
+    padding: 15px;
+    background-color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+
+@media (min-width: 1024px) {
+    body {
+        max-width: 1024px;
+        justify-content: space-between;
+    }
+}
