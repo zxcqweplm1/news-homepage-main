@@ -1,12 +1,12 @@
 import "./App.css";
-import heroImage from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/image-web-3-mobile.jpg";
-import retroComputer from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/image-retro-pcs.jpg";
-import keyboard from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/image-top-laptops.jpg";
-import controller from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/image-gaming-growth.jpg";
-import logo from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/logo.svg";
-import svg from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/icon-menu.svg";
-import heroDesktop from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/image-web-3-desktop.jpg";
-import close from "/home/user/code/frontendmentor/news-homepage-main/news/src/assets/images/icon-menu-close.svg";
+import retroComputer from "./assets/images/image-retro-pcs.jpg";
+import keyboard from "./assets/images/image-top-laptops.jpg";
+import controller from "./assets/images/image-gaming-growth.jpg";
+import logo from "./assets/images/logo.svg";
+import svg from "./assets/images/icon-menu.svg";
+import heroImage from "./assets/images/image-web-3-mobile.jpg";
+import heroDesktop from "./assets/images/image-web-3-desktop.jpg";
+import close from "./assets/images/icon-menu-close.svg";
 import { useState } from "react";
 
 
